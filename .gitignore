@@ -1,0 +1,33 @@
+# ============================================================
+# 官方线刷包 oriole-tq3a.230901.001（约 5GB，不入库）
+# 下载与放置方法见：oriole-tq3a.230901.001/README.md
+# ============================================================
+oriole-tq3a.230901.001/*
+!oriole-tq3a.230901.001/README.md
+
+# patched boot 镜像（可在本地用 Magisk/KSU 重新 patch）
+root方案/*.img
+
+# 大二进制工具（请自行下载对应版本）
+ebpf_frida/bpftrace
+ebpf_frida/frida-server
+ebpf_frida/frida-server-*
+ebpf_frida/bpftool
+ebpf_frida/ecapture
+ebpf_frida/estrace
+ebpf_frida/eBPFDexDumper
+
+# 敏感凭证，切勿上传
+keybox.xml
+
+# 模块 zip 已足够，无需提交解压目录
+ksu模块/LSPosed-v1.9.2-7024-zygisk-release/
+ksu模块/Shamiko-v1.2.1-383-release/
+
+# 无关设备遗留
+twrp-3.3.0-0-bullhead.img
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+*.tmp
